@@ -3,11 +3,11 @@
 Code of the numerical experiments of
 
 > **Fast Spawn&Prune (FS&P): Global convergence of stochastic conic particle gradient descent via birth/death process**
-> Yohann De Castro, Sébastien Gadat, Clément Marteau (arXiv, 2026, second version).
+> Yohann De Castro, Sébastien Gadat, Clément Marteau, [arXiv:2605.19784](https://arxiv.org/abs/2605.19784) (2026, second version).
 
 The repository follows the second version of the paper: Figure 1 (one run of the algorithm in dimension 2) and Section 4 (deconvolution on the cube, comparison with FastPart at equal work, Gaussian mixture, two-layer ReLU network on California Housing).
 
-The material of the first version of the paper (notebooks, figures, saved results) is in the folder [`v1/`](v1/). The git tag `v1` gives the repository as it was for the first version.
+The material of the first version of the paper (notebooks, figures, saved results) is in the folder [`v1/`](v1/). The first version is [arXiv:2605.19784v1](https://arxiv.org/abs/2605.19784v1); the git tag `v1` gives the repository as it was for it.
 
 ## Start here: `companion_v2.ipynb`
 
@@ -113,8 +113,9 @@ See [`requirements.txt`](requirements.txt).
 @article{decastro2026fastpart2,
   title  = {Fast Spawn\&Prune ({FS\&P}): Global convergence of stochastic conic particle gradient descent via birth/death process},
   author = {De Castro, Yohann and Gadat, S{\'e}bastien and Marteau, Cl{\'e}ment},
-  journal= {arXiv},
-  year   = {2026}
+  journal= {arXiv preprint arXiv:2605.19784},
+  year   = {2026},
+  url    = {https://arxiv.org/abs/2605.19784}
 }
 ```
 

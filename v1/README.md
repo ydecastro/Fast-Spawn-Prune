@@ -1,6 +1,6 @@
 # First version of the paper: companion material
 
-This folder holds the notebooks, figures and saved results of the first version of the paper. The second version, which the root of the repository follows, has a new numerical section and does not report these runs any more. The git tag `v1` gives the repository as it was for the first version.
+This folder holds the notebooks, figures and saved results of the first version of the paper ([arXiv:2605.19784v1](https://arxiv.org/abs/2605.19784v1)). The second version, which the root of the repository follows, has a new numerical section and does not report these runs any more. The git tag `v1` gives the repository as it was for the first version.
 
 The notebooks of this folder use a birth and death rule, the *companion rule*, which differs from Algorithm 1 of the paper. It is a heuristic: the theorems of the paper do not cover it. [`companion_rule.ipynb`](companion_rule.ipynb) writes it out and compares it with Algorithm 1.
 
